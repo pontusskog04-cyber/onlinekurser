@@ -152,7 +152,7 @@ AstraZeneca
 26-11-25	1876.00
 26-11-26	1881.50
 26-11-27	1882.00
-Polischef Pharmaceuticals
+Polishchuk Pharmaceuticals
 02-08-01	100.00
 02-08-02	104.70
 02-08-05	113.18
